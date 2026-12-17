@@ -109,7 +109,10 @@ html.pj-open .pj-ns{display:flex;animation:pjnext .6s cubic-bezier(.22,1,.36,1) 
 html.pj-closing .pj-ns{animation:pjnext-out .3s cubic-bezier(.65,0,.35,1) forwards}
 :fullscreen .pj-fs{display:none}
 .pj-hero:fullscreen,.pj-frame:fullscreen,.pj-g:fullscreen{background:#000}
-.pj-hero:fullscreen video,.pj-frame:fullscreen video,.pj-g:fullscreen video{object-fit:contain!important}
+:-webkit-full-screen .pj-fs{display:none}
+.pj-hero:-webkit-full-screen,.pj-frame:-webkit-full-screen,.pj-g:-webkit-full-screen{background:#000}
+:fullscreen video,video:fullscreen{background:#000;object-fit:contain!important}
+:-webkit-full-screen video,video:-webkit-full-screen{background:#000;object-fit:contain!important}
 @keyframes pjslide{from{transform:translateX(calc(100vw - var(--sw)))}to{transform:none}}
 @keyframes pjcounter{from{transform:translateX(calc(var(--sw) - 100vw))}to{transform:none}}
 .pj-back{display:inline-block;margin-bottom:20px;color:#6b6b6b;transition:color .2s}
